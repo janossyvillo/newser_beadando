@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newser – Galéria</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+
+  <!-- HAMBURGER – teljesen balra -->
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menü megnyitása">
+    ☰
+  </button>
+
+  <!-- MAX-WIDTH CSATORNA -->
+  <div class="header-inner">
+    <a href="index.html" class="logo">Newser</a>
+
+    <nav class="main-nav">
+      <a href="belfold.html">Belföld</a>
+      <a href="kulfold.html">Külföld</a>
+      <a href="kult.html">Kult</a>
+      <a href="sport.html">Sport</a>
+    </nav>
+  </div>
+
+</header>
+
+<!-- Oldalsó (balról lenyíló) menü -->
+<div class="side-menu-backdrop" id="side-menu-backdrop"></div>
+
+<aside class="side-menu" id="side-menu">
+  <div class="side-menu-header">
+    <span>Menü</span>
+    <button class="side-menu-close" id="side-menu-close" aria-label="Menü bezárása">×</button>
+  </div>
+  <nav class="side-menu-nav">
+    <a href="galeria.html">Galéria</a>
+    <a href="settings.html">Beállítások</a>
+    <a href="kapcsolat.html">Kapcsolat</a>
+  </nav>
+</aside>
+
+<main class="layout">
+
+  <section class="hero">
+    <h1>Galéria</h1>
+    <p>Minden, ami fotó.</p>
+  </section>
+
+  <!-- FOTO-NAP GALÉRIA BLOKK -->
+  <section class="photo-day" id="photo-day">
+    <div class="layout">
+
+      <header class="photo-day__header">
+        <h2>A nap képekben</h2>
+        <p>Válogass rovatok szerint!</p>
+      </header>
+
+      <!-- Szűrők -->
+      <div class="photo-day__filters">
+        <button class="photo-filter-btn is-active" data-category="all">Összes</button>
+        <button class="photo-filter-btn" data-category="belfold">Belföld</button>
+        <button class="photo-filter-btn" data-category="kulfold">Külföld</button>
+        <button class="photo-filter-btn" data-category="kult">Kult</button>
+        <button class="photo-filter-btn" data-category="sport">Sport</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="photo-day__grid" id="photo-grid"></div>
+
+    </div>
+
+    <!-- Modal -->
+    <div class="photo-modal" id="photo-modal" aria-hidden="true">
+
+      <div class="photo-modal__backdrop" data-photo-modal-close></div>
+
+      <div class="photo-modal__dialog" role="dialog" aria-modal="true">
+
+        <button class="photo-modal__close" data-photo-modal-close>&times;</button>
+
+        <div class="photo-modal__content">
+          <img id="photo-modal-image" src="" alt="">
+          <div class="photo-modal__info">
+            <h3 id="photo-modal-title"></h3>
+            <p id="photo-modal-description"></p>
+            <p class="photo-modal__meta">
+              <span id="photo-modal-category"></span> · 
+              <span id="photo-modal-date"></span>
+            </p>
+            <p id="photo-modal-caption" class="photo-modal__caption"></p>
+          </div>
+        </div>
+
+        <button class="photo-modal__nav photo-modal__nav--prev" id="photo-modal-prev">‹</button>
+        <button class="photo-modal__nav photo-modal__nav--next" id="photo-modal-next">›</button>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2025 Newser – Saját hírcímlapod</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newser – Belföld</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  
+</head>
+<body>
+<header class="site-header">
+
+  <!-- HAMBURGER – teljesen balra, a headeren belül -->
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menü megnyitása">
+    ☰
+  </button>
+
+  <!-- MAX-WIDTH CSATORNA: logó + menü -->
+  <div class="header-inner">
+    <a href="index.html" class="logo">Newser</a>
+
+    <nav class="main-nav">
+      <a href="belfold.html">Belföld</a>
+      <a href="kulfold.html">Külföld</a>
+      <a href="kult.html">Kult</a>
+      <a href="sport.html">Sport</a>
+    </nav>
+  </div>
+
+</header>
+
+<!-- Oldalsó (balról lenyíló) menü -->
+<div class="side-menu-backdrop" id="side-menu-backdrop"></div>
+
+<aside class="side-menu" id="side-menu">
+  <div class="side-menu-header">
+    <span>Menü</span>
+    <button class="side-menu-close" id="side-menu-close" aria-label="Menü bezárása">×</button>
+  </div>
+  <nav class="side-menu-nav">
+    <a href="galeria.html">Galéria</a>
+    <a href="settings.html">Beállítások</a>
+    <a href="kapcsolat.html">Kapcsolat</a>
+  </nav>
+</aside>
+
+  <main class="layout">
+    <section class="hero">
+      <h1>Belföldi hírek</h1>
+      <p>Minden, ami belföld.</p>
+    </section>
+
+    <section class="content">
+      <div class="news-feed" id="news-feed" data-category="belfold">
+        <!-- Belföldi hírek ide kerülnek JavaScriptből -->
+      </div>
+
+      <aside class="sidebar">
+        <h2>Rovatinfó</h2>
+        <p>Belföldi hírek a Newser hírfolyamából.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Newser – Saját hírcímlapod</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

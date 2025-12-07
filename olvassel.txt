@@ -1,0 +1,30 @@
+Név: Jánossy Villő
+
+URL: https://github.com/janossyvillo/newser_beadando.git
+
+Az elkészült honlap rövid leírása:
+A Newser egy személyre szabható online híroldal, ahol a felhasználó állíthatja be, milyen témák érdeklik. A címlapon csak a kiválasztott rovat cikkei jelennek meg.
+
+Saját JavaScript kód:
+- js/main.js:
+  - Hírkártyák generálása egy newsItems tömbből.
+  - A beállítások oldalon (settings.html) a felhasználó elmentheti, mely rovatok érdeklik; ezt a preferredCategories kulcs alatt mentem el a localStorage-be.
+  - A híroldalakon a beállított preferenciák alapján módosul, mely rovatok jelennek meg / hogyan jelennek meg.
+  - A kapcsolat oldalon (kapcsolat.html) a initContactForm() függvény végzi az űrlap validálását (név, e-mail, születési év, téma, érdeklődési rovatok, gyakoriság, ÁSZF).
+
+- js/gallery.js:
+  - Egy photosOfTheDay tömbből fotók kártyaként jelennek meg a galéria oldalon.
+  - Kategória szerinti szűrés (belföld, külföld, sport, kult, mind).
+  - Nagyított, modális nézet, billentyűzettel is lapozható (bal/jobb nyíl) és Esc billentyűvel zárható.
+
+Használt font:
+- Google Web Font: Open Sans
+  - Betöltés: minden HTML oldal <head> részében, a fonts.googleapis.com linkkel.
+  - Alkalmazás: css/style.css-ben a body elemnél és az általános tipográfiánál.
+
+Külső források:
+- Képek: Pexels  – a fájlnevek alapján, valamint a modal-captionben, forrásmegjelöléssel feltüntetve.
+- Hírek inspirációja: Telex, BBC, Guardian. 
+- Logó: Canva.
+- ChatGPT: kód- és szövegírási segítség a JavaScript logika és a szövegezés finomításához.
+

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newser – Kapcsolat</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+  <header class="site-header">
+
+  <!-- HAMBURGER – teljesen balra, a headeren belül -->
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menü megnyitása">
+    ☰
+  </button>
+
+  <!-- MAX-WIDTH CSATORNA: logó + menü -->
+  <div class="header-inner">
+    <a href="index.html" class="logo">Newser</a>
+
+    <nav class="main-nav">
+      <a href="belfold.html">Belföld</a>
+      <a href="kulfold.html">Külföld</a>
+      <a href="kult.html">Kult</a>
+      <a href="sport.html">Sport</a>
+    </nav>
+  </div>
+
+</header>
+
+<!-- Oldalsó (balról lenyíló) menü -->
+<div class="side-menu-backdrop" id="side-menu-backdrop"></div>
+
+<aside class="side-menu" id="side-menu">
+  <div class="side-menu-header">
+    <span>Menü</span>
+    <button class="side-menu-close" id="side-menu-close" aria-label="Menü bezárása">×</button>
+  </div>
+  <nav class="side-menu-nav">
+    <a href="galeria.html">Galéria</a>
+    <a href="settings.html">Beállítások</a>
+    <a href="kapcsolat.html">Kapcsolat</a>
+  </nav>
+</aside>
+
+  <main class="layout">
+    <section class="hero">
+      <h1>Kapcsolat</h1>
+      <p>Írj nekünk, ha visszajelzést adnál a Newserrel kapcsolatban vagy javaslatod van.</p>
+    </section>
+
+    <section class="content">
+      <div class="form-card">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Név<span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Teljes neved">
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail cím<span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="te@pelda.hu">
+          </div>
+
+          <div class="form-group">
+            <label for="birthyear">Születési év<span class="required">*</span></label>
+            <input type="number" id="birthyear" name="birthyear" min="1900" max="2025" placeholder="pl. 2000">
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Téma<span class="required">*</span></label>
+            <select id="topic" name="topic">
+              <option value="">Válassz egy témát…</option>
+              <option value="feedback">Visszajelzés az oldalról</option>
+              <option value="bug">Hiba bejelentése</option>
+              <option value="idea">Fejlesztési ötlet</option>
+              <option value="other">Egyéb kérdés</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <span class="label-block">Mely rovatok érdekelnek leginkább?<span class="required">*</span></span>
+            <label class="inline-option">
+              <input type="checkbox" name="interest" value="belfold">
+              Belföld
+            </label>
+            <label class="inline-option">
+              <input type="checkbox" name="interest" value="kulfold">
+              Külföld
+            </label>
+            <label class="inline-option">
+              <input type="checkbox" name="interest" value="kult">
+              Kult
+            </label>
+            <label class="inline-option">
+              <input type="checkbox" name="interest" value="sport">
+              Sport
+            </label>
+          </div>
+
+          <div class="form-group">
+            <span class="label-block">Hírlevél gyakorisága</span>
+            <label class="inline-option">
+              <input type="radio" name="frequency" value="none" checked>
+              Nem kérek hírlevelet
+            </label>
+            <label class="inline-option">
+              <input type="radio" name="frequency" value="daily">
+              Napi összefoglaló
+            </label>
+            <label class="inline-option">
+              <input type="radio" name="frequency" value="weekly">
+              Heti összefoglaló
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Üzenet<span class="required">*</span></label>
+            <textarea id="message" name="message" rows="4" placeholder="Írd le pár mondatban az üzeneted…"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="inline-option">
+              <input type="checkbox" id="terms" name="terms">
+              Elfogadom, hogy az üzenetem feldolgozásra kerül.<span class="required">*</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">Üzenet elküldése</button>
+
+          <ul id="contact-errors" class="form-errors"></ul>
+          <p id="contact-success" class="form-success"></p>
+        </form>
+      </div>
+
+      <aside class="sidebar">
+        <h2>Elérhetőség</h2>
+        <p>Ez egy tanulási célú projektoldal, a Newser nem valós szolgáltatás.</p>
+        <p>Az űrlap tesztjellegű, az adatokat nem továbbítjuk valódi szerverre.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Newser – Saját hírcímlapod</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
